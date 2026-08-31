@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevOps Roadmap 2026 — Complete Learning Guide</title>
+    <meta name="description" content="A comprehensive, interactive DevOps learning roadmap for 2026. Master Linux, Docker, Kubernetes, CI/CD, IaC, Cloud, Monitoring, GitOps, Platform Engineering and more." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- ======== Floating Particles Background ======== -->
+    <div class="particles" id="particles"></div>
+
+    <!-- ======== Navigation ======== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">⚙️</span>
+            <span class="nav-title">DevOps <span class="accent">2026</span></span>
+        </div>
+        <div class="nav-center">
+            <div class="search-wrapper" id="searchWrapper">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="searchInput" class="search-input" placeholder="Search topics, tools, skills…" autocomplete="off" />
+                <kbd class="search-kbd">Ctrl+K</kbd>
+            </div>
+        </div>
+        <div class="nav-actions">
+            <div class="progress-ring-wrapper" title="Roadmap Progress">
+                <svg class="progress-ring" viewBox="0 0 44 44">
+                    <circle class="progress-ring-bg" cx="22" cy="22" r="18" />
+                    <circle class="progress-ring-fill" id="progressRing" cx="22" cy="22" r="18" />
+                </svg>
+                <span class="progress-text" id="progressText">0%</span>
+            </div>
+            <button class="btn-icon" id="toggleTheme" title="Toggle Theme">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======== Hero Section ======== -->
+    <header class="hero" id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hero-badge">🚀 Complete Learning Path</div>
+            <h1 class="hero-title">
+                DevOps Roadmap
+                <span class="hero-year">2026</span>
+            </h1>
+            <p class="hero-subtitle">
+                From zero to production-ready. Master every tool, concept, and practice you need to become a world-class DevOps Engineer — with curated resources, hands-on projects, and a clear path forward.
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="14">0</span>
+                    <span class="stat-label">Phases</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="75">0</span>
+                    <span class="stat-label">Topics</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="200">0</span>
+                    <span class="stat-label">Resources</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Months</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#phase-1" class="btn btn-primary">Start Your Journey</a>
+                <a href="#overview" class="btn btn-outline">View Overview</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </header>
+
+    <!-- ======== Overview / Table of Contents ======== -->
+    <section class="overview" id="overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Overview</span>
+                <h2 class="section-title">Your Learning Journey</h2>
+                <p class="section-desc">14 structured phases taking you from fundamentals to advanced platform engineering. Click any phase to jump directly to it.</p>
+            </div>
+            <div class="overview-grid" id="overviewGrid">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== Timeline / Roadmap ======== -->
+    <main class="roadmap" id="roadmap">
+        <div class="timeline-line" id="timelineLine"></div>
+
+        <!-- ===== PHASE 1 ===== -->
+        <section class="phase" id="phase-1" data-phase="1">
+            <div class="phase-marker"><span>01</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🐧</div>
+                <div>
+                    <span class="phase-tag beginner">Beginner · Month 1</span>
+                    <h2 class="phase-title">Linux & OS Fundamentals</h2>
+                    <p class="phase-desc">The backbone of DevOps. Nearly all servers run Linux, so mastering the command line and OS concepts is non-negotiable.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <!-- Card 1.1 -->
+                <article class="card" data-topic="linux-basics">
+                    <div class="card-header">
+                        <div class="card-icon">🖥️</div>
+                        <h3>Linux Command Line</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Learn to navigate the filesystem, manage files, use pipes & redirection, text processing with <code>grep</code>, <code>awk</code>, <code>sed</code>, and understand file permissions (<code>chmod</code>, <code>chown</code>).</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">File System</span>
+                            <span class="skill-tag">Permissions</span>
+                            <span class="skill-tag">Pipes</span>
+                            <span class="skill-tag">Text Processing</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Filesystem Hierarchy Standard (FHS) — <code>/etc</code>, <code>/var</code>, <code>/usr</code>, <code>/home</code></li>
+                            <li>File permissions: owner, group, others; symbolic vs numeric notation</li>
+                            <li>Standard streams: stdin, stdout, stderr & redirection (<code>></code>, <code>>></code>, <code>2>&1</code>)</li>
+                            <li>Piping commands: <code>|</code>, <code>xargs</code>, <code>tee</code></li>
+                            <li>Text processing: <code>grep -rn</code>, <code>awk '{print $1}'</code>, <code>sed 's/old/new/g'</code>, <code>cut</code>, <code>sort</code>, <code>uniq</code></li>
+                            <li>Finding files: <code>find</code>, <code>locate</code>, <code>which</code>, <code>whereis</code></li>
+                            <li>Archiving: <code>tar</code>, <code>gzip</code>, <code>zip</code></li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://linuxjourney.com/" target="_blank" rel="noopener" class="resource free">Linux Journey — Interactive free course</a>
+                            <a href="https://www.edx.org/learn/linux/the-linux-foundation-introduction-to-linux" target="_blank" rel="noopener" class="resource free">edX — Introduction to Linux (Linux Foundation)</a>
+                            <a href="https://overthewire.org/wargames/bandit/" target="_blank" rel="noopener" class="resource free">OverTheWire: Bandit — Learn CLI through challenges</a>
+                            <a href="https://www.youtube.com/watch?v=sWbUDq4S6Y8" target="_blank" rel="noopener" class="resource free">FreeCodeCamp — Linux for Beginners (YouTube)</a>
+                            <a href="https://www.amazon.com/Linux-Command-Line-Complete-Introduction/dp/1593279523" target="_blank" rel="noopener" class="resource paid">📘 The Linux Command Line — William Shotts</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="linux-basics" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <!-- Card 1.2 -->
+                <article class="card" data-topic="shell-scripting">
+                    <div class="card-header">
+                        <div class="card-icon">📜</div>
+                        <h3>Shell Scripting (Bash)</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Automate repetitive tasks with Bash scripts. Learn variables, loops, conditionals, functions, exit codes, and cron jobs.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">Automation</span>
+                            <span class="skill-tag">Cron</span>
+                            <span class="skill-tag">Scripting</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Variables, quoting, and parameter expansion (<code>${VAR:-default}</code>)</li>
+                            <li>Conditionals: <code>if/elif/else</code>, <code>[[ ]]</code> tests, <code>case</code> statements</li>
+                            <li>Loops: <code>for</code>, <code>while</code>, <code>until</code></li>
+                            <li>Functions, local variables, return codes</li>
+                            <li>Exit codes & error handling: <code>set -euo pipefail</code>, <code>trap</code></li>
+                            <li>Scheduling with <code>cron</code> and <code>systemd timers</code></li>
+                            <li>Script debugging: <code>set -x</code>, <code>shellcheck</code></li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.shellscript.sh/" target="_blank" rel="noopener" class="resource free">Shell Scripting Tutorial (shellscript.sh)</a>
+                            <a href="https://www.gnu.org/software/bash/manual/" target="_blank" rel="noopener" class="resource free">GNU Bash Reference Manual</a>
+                            <a href="https://www.learnshell.org/" target="_blank" rel="noopener" class="resource free">LearnShell.org — Interactive tutorials</a>
+                            <a href="https://github.com/dylanaraps/pure-bash-bible" target="_blank" rel="noopener" class="resource free">Pure Bash Bible (GitHub)</a>
+                            <a href="https://www.shellcheck.net/" target="_blank" rel="noopener" class="resource free">ShellCheck — Online linter for shell scripts</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="shell-scripting" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <!-- Card 1.3 -->
+                <article class="card" data-topic="linux-admin">
+                    <div class="card-header">
+                        <div class="card-icon">🔧</div>
+                        <h3>Linux System Administration</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Manage processes, services, packages, users, storage, and system logs. Understand <code>systemd</code> and boot processes.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">systemd</span>
+                            <span class="skill-tag">Package Mgmt</span>
+                            <span class="skill-tag">Users</span>
+                            <span class="skill-tag">Storage</span>
+                            <span class="skill-tag">Logs</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Process management: <code>ps</code>, <code>top</code>, <code>htop</code>, <code>kill</code>, <code>nice</code>, <code>nohup</code></li>
+                            <li>Service management with <code>systemctl</code> — start, stop, enable, status, journal</li>
+                            <li>Package managers: <code>apt</code> (Debian/Ubuntu), <code>dnf</code>/<code>yum</code> (RHEL/Fedora)</li>
+                            <li>User/group management: <code>useradd</code>, <code>usermod</code>, <code>passwd</code>, <code>/etc/sudoers</code></li>
+                            <li>Disk management: <code>lsblk</code>, <code>fdisk</code>, <code>mount</code>, <code>df</code>, <code>du</code>, LVM basics</li>
+                            <li>Log management: <code>journalctl</code>, <code>/var/log</code>, <code>logrotate</code></li>
+                            <li>Boot process: BIOS/UEFI → bootloader → kernel → init (systemd)</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://training.linuxfoundation.org/training/introduction-to-linux/" target="_blank" rel="noopener" class="resource free">Linux Foundation — Intro to Linux</a>
+                            <a href="https://www.redhat.com/en/services/training/rh124-red-hat-system-administration-i" target="_blank" rel="noopener" class="resource paid">Red Hat System Administration I (RHCSA track)</a>
+                            <a href="https://www.youtube.com/watch?v=wBp0Rb-ZJak" target="_blank" rel="noopener" class="resource free">The Linux Experiment — YouTube Channel</a>
+                            <a href="https://kodekloud.com/courses/linux-basics-course/" target="_blank" rel="noopener" class="resource paid">KodeKloud — Linux Basics Course</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="linux-admin" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 2 ===== -->
+        <section class="phase" id="phase-2" data-phase="2">
+            <div class="phase-marker"><span>02</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🌐</div>
+                <div>
+                    <span class="phase-tag beginner">Beginner · Month 1–2</span>
+                    <h2 class="phase-title">Networking & Security Fundamentals</h2>
+                    <p class="phase-desc">Understand how data moves across networks. DNS, HTTP, firewalls, SSL/TLS, and SSH are the daily bread of a DevOps engineer.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="networking">
+                    <div class="card-header">
+                        <div class="card-icon">🔌</div>
+                        <h3>Networking Essentials</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Understand the OSI model, TCP/IP, DNS resolution, HTTP/HTTPS, subnetting, and common networking tools.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">TCP/IP</span>
+                            <span class="skill-tag">DNS</span>
+                            <span class="skill-tag">HTTP</span>
+                            <span class="skill-tag">Subnetting</span>
+                            <span class="skill-tag">OSI Model</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>OSI 7-layer model & TCP/IP 4-layer model</li>
+                            <li>IP addressing, CIDR notation, subnetting</li>
+                            <li>DNS: A, AAAA, CNAME, MX, NS, TXT records; <code>dig</code>, <code>nslookup</code></li>
+                            <li>HTTP methods, status codes, headers, cookies, caching</li>
+                            <li>TCP vs UDP, three-way handshake, ports</li>
+                            <li>Network troubleshooting: <code>ping</code>, <code>traceroute</code>, <code>netstat</code>/<code>ss</code>, <code>curl</code>, <code>tcpdump</code>, <code>nmap</code></li>
+                            <li>Load balancers, reverse proxies, NAT, VPN basics</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.youtube.com/playlist?list=PLIFyRwBY_4bRLmKfP1KnZA6rZbRHtxmXi" target="_blank" rel="noopener" class="resource free">Practical Networking — YouTube Playlist</a>
+                            <a href="https://www.cloudflare.com/learning/" target="_blank" rel="noopener" class="resource free">Cloudflare Learning Center</a>
+                            <a href="https://www.coursera.org/learn/computer-networking" target="_blank" rel="noopener" class="resource free">Google — The Bits and Bytes of Computer Networking</a>
+                            <a href="https://iximiuz.com/en/posts/computer-networking-101/" target="_blank" rel="noopener" class="resource free">Computer Networking 101 — iximiuz</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="networking" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="security-basics">
+                    <div class="card-header">
+                        <div class="card-icon">🔐</div>
+                        <h3>Security & SSH</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Master SSH key-based authentication, SSL/TLS certificates, firewalls (<code>iptables</code>/<code>nftables</code>/<code>ufw</code>), and security hardening.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SSH</span>
+                            <span class="skill-tag">SSL/TLS</span>
+                            <span class="skill-tag">Firewalls</span>
+                            <span class="skill-tag">Hardening</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>SSH: key generation (<code>ssh-keygen</code>), <code>~/.ssh/config</code>, agent forwarding, tunneling</li>
+                            <li>SSL/TLS: certificates, CAs, Let's Encrypt, certificate chains, mTLS</li>
+                            <li>Firewalls: <code>ufw</code>, <code>iptables</code>, security groups (cloud)</li>
+                            <li>Secrets management basics: environment variables, vaults</li>
+                            <li>OWASP Top 10, principle of least privilege</li>
+                            <li>SELinux / AppArmor basics</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.ssh.com/academy/ssh" target="_blank" rel="noopener" class="resource free">SSH Academy — Complete SSH Guide</a>
+                            <a href="https://letsencrypt.org/docs/" target="_blank" rel="noopener" class="resource free">Let's Encrypt Documentation</a>
+                            <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener" class="resource free">OWASP Top 10</a>
+                            <a href="https://www.youtube.com/watch?v=hQWRp-FdTpc" target="_blank" rel="noopener" class="resource free">SSH Crash Course — Traversy Media</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="security-basics" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 3 ===== -->
+        <section class="phase" id="phase-3" data-phase="3">
+            <div class="phase-marker"><span>03</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🐍</div>
+                <div>
+                    <span class="phase-tag beginner">Beginner · Month 2</span>
+                    <h2 class="phase-title">Programming & Scripting</h2>
+                    <p class="phase-desc">At least one programming language is essential. Python is the top choice for DevOps automation, with Go increasingly important for cloud-native tooling.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="python">
+                    <div class="card-header">
+                        <div class="card-icon">🐍</div>
+                        <h3>Python for DevOps</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Learn Python fundamentals, file I/O, subprocess management, REST APIs, JSON/YAML parsing, and automation scripts.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python 3</span>
+                            <span class="skill-tag">APIs</span>
+                            <span class="skill-tag">Automation</span>
+                            <span class="skill-tag">Boto3</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Data types, control flow, functions, OOP basics</li>
+                            <li>File handling, JSON/YAML parsing (<code>json</code>, <code>pyyaml</code>)</li>
+                            <li><code>subprocess</code> module for running shell commands</li>
+                            <li>REST API interaction with <code>requests</code> library</li>
+                            <li>AWS SDK: <code>boto3</code>; Azure SDK; GCP client libraries</li>
+                            <li>Virtual environments: <code>venv</code>, <code>pip</code>, <code>poetry</code></li>
+                            <li>Writing CLI tools with <code>argparse</code> or <code>click</code></li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://automatetheboringstuff.com/" target="_blank" rel="noopener" class="resource free">Automate the Boring Stuff with Python (free online)</a>
+                            <a href="https://www.learnpython.org/" target="_blank" rel="noopener" class="resource free">LearnPython.org — Interactive tutorial</a>
+                            <a href="https://realpython.com/" target="_blank" rel="noopener" class="resource free">Real Python — Tutorials & articles</a>
+                            <a href="https://github.com/PacktPublishing/Python-for-DevOps" target="_blank" rel="noopener" class="resource free">Python for DevOps — O'Reilly (GitHub repo)</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="python" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="golang">
+                    <div class="card-header">
+                        <div class="card-icon">🔷</div>
+                        <h3>Go (Golang) Basics</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Go powers Kubernetes, Docker, Terraform, and most cloud-native tools. Learn the basics to read and contribute to these projects.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Go</span>
+                            <span class="skill-tag">Concurrency</span>
+                            <span class="skill-tag">CLI Tools</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Variables, types, structs, interfaces</li>
+                            <li>Goroutines and channels for concurrency</li>
+                            <li>Error handling patterns</li>
+                            <li>Building CLI tools with <code>cobra</code></li>
+                            <li>Go modules and dependency management</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://go.dev/tour/" target="_blank" rel="noopener" class="resource free">A Tour of Go — Official interactive tutorial</a>
+                            <a href="https://gobyexample.com/" target="_blank" rel="noopener" class="resource free">Go by Example</a>
+                            <a href="https://www.youtube.com/watch?v=yyUHQIec83I" target="_blank" rel="noopener" class="resource free">Golang Tutorial for Beginners — TechWorld with Nana</a>
+                            <a href="https://quii.gitbook.io/learn-go-with-tests" target="_blank" rel="noopener" class="resource free">Learn Go with Tests</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="golang" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 4 ===== -->
+        <section class="phase" id="phase-4" data-phase="4">
+            <div class="phase-marker"><span>04</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">📦</div>
+                <div>
+                    <span class="phase-tag beginner">Beginner · Month 2–3</span>
+                    <h2 class="phase-title">Version Control with Git</h2>
+                    <p class="phase-desc">Git is the foundation of all modern DevOps workflows. Every CI/CD pipeline, IaC repo, and collaboration flow depends on it.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="git">
+                    <div class="card-header">
+                        <div class="card-icon">🔀</div>
+                        <h3>Git & GitHub/GitLab</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Master Git branching strategies, merge vs rebase, conflict resolution, Git hooks, and platform workflows (PRs, issues, code reviews).</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">GitLab</span>
+                            <span class="skill-tag">Branching</span>
+                            <span class="skill-tag">Code Review</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Git internals: objects, refs, HEAD, index</li>
+                            <li>Branching strategies: Git Flow, GitHub Flow, Trunk-Based Development</li>
+                            <li>Merge vs Rebase vs Squash</li>
+                            <li>Conflict resolution, <code>git stash</code>, <code>git cherry-pick</code></li>
+                            <li>Git hooks (pre-commit, commit-msg) & <code>pre-commit</code> framework</li>
+                            <li>Pull Requests, Code Reviews, Branch Protection Rules</li>
+                            <li>Monorepo vs Polyrepo strategies</li>
+                            <li>Signing commits with GPG</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://learngitbranching.js.org/" target="_blank" rel="noopener" class="resource free">Learn Git Branching — Visual & interactive</a>
+                            <a href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener" class="resource free">Pro Git Book (free online)</a>
+                            <a href="https://www.atlassian.com/git/tutorials" target="_blank" rel="noopener" class="resource free">Atlassian Git Tutorials</a>
+                            <a href="https://ohshitgit.com/" target="_blank" rel="noopener" class="resource free">Oh Shit, Git!?! — Quick fixes</a>
+                            <a href="https://lab.github.com/" target="_blank" rel="noopener" class="resource free">GitHub Skills — Hands-on courses</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="git" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 5 ===== -->
+        <section class="phase" id="phase-5" data-phase="5">
+            <div class="phase-marker"><span>05</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🐳</div>
+                <div>
+                    <span class="phase-tag intermediate">Intermediate · Month 3–4</span>
+                    <h2 class="phase-title">Containerization</h2>
+                    <p class="phase-desc">Containers changed everything. Docker is the standard, and understanding container images, networking, and volumes is essential.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="docker">
+                    <div class="card-header">
+                        <div class="card-icon">🐳</div>
+                        <h3>Docker Deep Dive</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Build, ship, and run applications in containers. Understand images, Dockerfiles, multi-stage builds, networking, volumes, and Docker Compose.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Dockerfile</span>
+                            <span class="skill-tag">Compose</span>
+                            <span class="skill-tag">Images</span>
+                            <span class="skill-tag">Networking</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Container vs VM: namespaces, cgroups, union filesystems</li>
+                            <li>Dockerfile best practices: layer caching, multi-stage builds, <code>.dockerignore</code></li>
+                            <li>Image optimization: distroless, Alpine, scratch images</li>
+                            <li>Networking: bridge, host, overlay networks</li>
+                            <li>Volumes: named volumes, bind mounts, tmpfs</li>
+                            <li>Docker Compose: multi-service apps, depends_on, healthchecks</li>
+                            <li>Container registries: Docker Hub, ECR, GCR, ACR, Harbor</li>
+                            <li>Security: rootless containers, image scanning (Trivy, Snyk)</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://docs.docker.com/get-started/" target="_blank" rel="noopener" class="resource free">Docker Official Get Started Guide</a>
+                            <a href="https://www.youtube.com/watch?v=3c-iBn73dDE" target="_blank" rel="noopener" class="resource free">Docker Tutorial — TechWorld with Nana (YouTube)</a>
+                            <a href="https://labs.play-with-docker.com/" target="_blank" rel="noopener" class="resource free">Play with Docker — Browser-based lab</a>
+                            <a href="https://kodekloud.com/courses/docker-for-the-absolute-beginner/" target="_blank" rel="noopener" class="resource paid">KodeKloud — Docker for Beginners</a>
+                            <a href="https://github.com/wsargent/docker-cheat-sheet" target="_blank" rel="noopener" class="resource free">Docker Cheat Sheet (GitHub)</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="docker" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="podman">
+                    <div class="card-header">
+                        <div class="card-icon">🦭</div>
+                        <h3>Podman & Container Alternatives</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Explore daemonless, rootless container runtimes. Podman is Docker-compatible and increasingly adopted in enterprise environments.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Podman</span>
+                            <span class="skill-tag">Buildah</span>
+                            <span class="skill-tag">Skopeo</span>
+                            <span class="skill-tag">OCI</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Podman vs Docker: daemonless architecture, rootless by default</li>
+                            <li>OCI (Open Container Initiative) standards</li>
+                            <li>Buildah for building OCI images</li>
+                            <li>Skopeo for copying/inspecting images across registries</li>
+                            <li>Podman Compose and Podman pods</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://podman.io/docs" target="_blank" rel="noopener" class="resource free">Podman Official Documentation</a>
+                            <a href="https://www.redhat.com/en/topics/containers/what-is-podman" target="_blank" rel="noopener" class="resource free">Red Hat — What is Podman?</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="podman" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 6 ===== -->
+        <section class="phase" id="phase-6" data-phase="6">
+            <div class="phase-marker"><span>06</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">☸️</div>
+                <div>
+                    <span class="phase-tag intermediate">Intermediate · Month 4–6</span>
+                    <h2 class="phase-title">Container Orchestration — Kubernetes</h2>
+                    <p class="phase-desc">Kubernetes is the industry standard for orchestrating containers at scale. This is the single most important skill to master.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="k8s-core">
+                    <div class="card-header">
+                        <div class="card-icon">☸️</div>
+                        <h3>Kubernetes Core Concepts</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Understand Pods, Deployments, Services, ConfigMaps, Secrets, Ingress, Namespaces, RBAC, and the Kubernetes architecture.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Pods</span>
+                            <span class="skill-tag">Deployments</span>
+                            <span class="skill-tag">Services</span>
+                            <span class="skill-tag">Ingress</span>
+                            <span class="skill-tag">RBAC</span>
+                            <span class="skill-tag">kubectl</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Architecture: control plane (API server, scheduler, controller manager, etcd) & worker nodes (kubelet, kube-proxy)</li>
+                            <li>Workloads: Pod, ReplicaSet, Deployment, StatefulSet, DaemonSet, Job, CronJob</li>
+                            <li>Networking: Services (ClusterIP, NodePort, LoadBalancer), Ingress controllers, NetworkPolicies</li>
+                            <li>Configuration: ConfigMaps, Secrets, Environment Variables</li>
+                            <li>Storage: PV, PVC, StorageClasses, CSI drivers</li>
+                            <li>Security: RBAC, ServiceAccounts, PodSecurityStandards, OPA/Gatekeeper</li>
+                            <li>Resource management: requests, limits, LimitRanges, ResourceQuotas, HPA, VPA</li>
+                            <li><code>kubectl</code> mastery: apply, get, describe, logs, exec, port-forward, debug</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://kubernetes.io/docs/tutorials/" target="_blank" rel="noopener" class="resource free">Kubernetes Official Tutorials</a>
+                            <a href="https://www.youtube.com/watch?v=X48VuDVv0do" target="_blank" rel="noopener" class="resource free">Kubernetes Tutorial for Beginners — TechWorld with Nana</a>
+                            <a href="https://kodekloud.com/courses/certified-kubernetes-administrator-cka/" target="_blank" rel="noopener" class="resource paid">KodeKloud — CKA Course (with labs)</a>
+                            <a href="https://killer.sh/" target="_blank" rel="noopener" class="resource paid">Killer.sh — CKA/CKAD Exam Simulators</a>
+                            <a href="https://labs.play-with-k8s.com/" target="_blank" rel="noopener" class="resource free">Play with Kubernetes — Browser-based lab</a>
+                            <a href="https://learnk8s.io/" target="_blank" rel="noopener" class="resource free">Learnk8s — Articles and visual guides</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="k8s-core" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="helm">
+                    <div class="card-header">
+                        <div class="card-icon">⎈</div>
+                        <h3>Helm & Kustomize</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Package managers and configuration overlays for Kubernetes. Helm charts and Kustomize are how production K8s manifests are managed.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Helm</span>
+                            <span class="skill-tag">Charts</span>
+                            <span class="skill-tag">Kustomize</span>
+                            <span class="skill-tag">Templating</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Helm: charts, templates, values, releases, repositories</li>
+                            <li>Creating custom Helm charts with <code>helm create</code></li>
+                            <li>Helm hooks, tests, and chart dependencies</li>
+                            <li>Kustomize: bases, overlays, patches, transformers</li>
+                            <li>Helm vs Kustomize: when to use which</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://helm.sh/docs/" target="_blank" rel="noopener" class="resource free">Helm Official Documentation</a>
+                            <a href="https://kustomize.io/" target="_blank" rel="noopener" class="resource free">Kustomize Official Site</a>
+                            <a href="https://www.youtube.com/watch?v=-ykwb1d0DXU" target="_blank" rel="noopener" class="resource free">Helm Tutorial — TechWorld with Nana</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="helm" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="service-mesh">
+                    <div class="card-header">
+                        <div class="card-icon">🕸️</div>
+                        <h3>Service Mesh (Istio / Linkerd)</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Service meshes handle service-to-service communication, mTLS, traffic management, and observability in microservices architectures.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Istio</span>
+                            <span class="skill-tag">Linkerd</span>
+                            <span class="skill-tag">mTLS</span>
+                            <span class="skill-tag">Traffic Mgmt</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Sidecar proxy pattern (Envoy)</li>
+                            <li>Automatic mTLS between services</li>
+                            <li>Traffic management: canary, A/B testing, circuit breaking, retries</li>
+                            <li>Observability: distributed tracing, metrics, access logs</li>
+                            <li>Istio vs Linkerd vs Cilium Service Mesh</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://istio.io/latest/docs/" target="_blank" rel="noopener" class="resource free">Istio Documentation</a>
+                            <a href="https://linkerd.io/getting-started/" target="_blank" rel="noopener" class="resource free">Linkerd Getting Started</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="service-mesh" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 7 ===== -->
+        <section class="phase" id="phase-7" data-phase="7">
+            <div class="phase-marker"><span>07</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🔄</div>
+                <div>
+                    <span class="phase-tag intermediate">Intermediate · Month 5–6</span>
+                    <h2 class="phase-title">CI/CD Pipelines</h2>
+                    <p class="phase-desc">Continuous Integration and Continuous Delivery/Deployment — the heartbeat of modern software delivery. Automate build, test, and deploy workflows.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="cicd-concepts">
+                    <div class="card-header">
+                        <div class="card-icon">🔄</div>
+                        <h3>CI/CD Concepts & GitHub Actions</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Understand CI/CD principles, pipeline design, and master GitHub Actions — the most popular CI/CD platform.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">CI/CD</span>
+                            <span class="skill-tag">GitHub Actions</span>
+                            <span class="skill-tag">Pipelines</span>
+                            <span class="skill-tag">Automation</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>CI vs CD vs CD (Continuous Integration, Delivery, Deployment)</li>
+                            <li>Pipeline stages: build → test → security scan → deploy</li>
+                            <li>GitHub Actions: workflows, jobs, steps, actions, secrets, matrix builds</li>
+                            <li>Reusable workflows and composite actions</li>
+                            <li>Artifact management and caching strategies</li>
+                            <li>Branch-based deployments and environment protections</li>
+                            <li>Testing in pipelines: unit, integration, E2E, SAST, DAST</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://docs.github.com/en/actions" target="_blank" rel="noopener" class="resource free">GitHub Actions Documentation</a>
+                            <a href="https://www.youtube.com/watch?v=R8_veQiYBjI" target="_blank" rel="noopener" class="resource free">GitHub Actions Tutorial — TechWorld with Nana</a>
+                            <a href="https://github.com/sdras/awesome-actions" target="_blank" rel="noopener" class="resource free">Awesome GitHub Actions (curated list)</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="cicd-concepts" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="gitlab-ci">
+                    <div class="card-header">
+                        <div class="card-icon">🦊</div>
+                        <h3>GitLab CI & Jenkins</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Explore enterprise-grade CI/CD platforms. GitLab CI is tightly integrated; Jenkins is the legacy king still widely used.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">GitLab CI</span>
+                            <span class="skill-tag">Jenkins</span>
+                            <span class="skill-tag">Pipelines</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>GitLab CI: <code>.gitlab-ci.yml</code>, stages, jobs, runners, artifacts, caching</li>
+                            <li>GitLab Auto DevOps and built-in container registry</li>
+                            <li>Jenkins: Jenkinsfile (declarative & scripted), agents, shared libraries</li>
+                            <li>Jenkins plugins ecosystem, Blue Ocean UI</li>
+                            <li>Self-hosted runners and scaling considerations</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://docs.gitlab.com/ee/ci/" target="_blank" rel="noopener" class="resource free">GitLab CI/CD Documentation</a>
+                            <a href="https://www.jenkins.io/doc/tutorials/" target="_blank" rel="noopener" class="resource free">Jenkins Official Tutorials</a>
+                            <a href="https://www.youtube.com/watch?v=7KCS70sCoK0" target="_blank" rel="noopener" class="resource free">Jenkins Tutorial — TechWorld with Nana</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="gitlab-ci" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 8 ===== -->
+        <section class="phase" id="phase-8" data-phase="8">
+            <div class="phase-marker"><span>08</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🏗️</div>
+                <div>
+                    <span class="phase-tag intermediate">Intermediate · Month 6–7</span>
+                    <h2 class="phase-title">Infrastructure as Code (IaC)</h2>
+                    <p class="phase-desc">Treat infrastructure like software. Define, version, review, and automate your entire infrastructure with code.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="terraform">
+                    <div class="card-header">
+                        <div class="card-icon">🟣</div>
+                        <h3>Terraform (OpenTofu)</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>The most popular IaC tool. Provision and manage cloud infrastructure across AWS, Azure, GCP, and 3000+ providers using declarative HCL.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Terraform</span>
+                            <span class="skill-tag">OpenTofu</span>
+                            <span class="skill-tag">HCL</span>
+                            <span class="skill-tag">State</span>
+                            <span class="skill-tag">Modules</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>HCL syntax: resources, data sources, variables, outputs, locals</li>
+                            <li>Terraform workflow: <code>init</code> → <code>plan</code> → <code>apply</code> → <code>destroy</code></li>
+                            <li>State management: remote backends (S3, GCS), state locking, <code>terraform import</code></li>
+                            <li>Modules: creating, publishing, and using reusable modules</li>
+                            <li>Workspaces for environment management</li>
+                            <li>Terraform Cloud / Spacelift / Atlantis for team collaboration</li>
+                            <li>OpenTofu: the open-source fork of Terraform</li>
+                            <li>Testing: <code>terraform validate</code>, <code>tflint</code>, <code>checkov</code>, <code>terraform test</code></li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://developer.hashicorp.com/terraform/tutorials" target="_blank" rel="noopener" class="resource free">HashiCorp Terraform Tutorials</a>
+                            <a href="https://www.youtube.com/watch?v=7xngnjfIlK4" target="_blank" rel="noopener" class="resource free">Terraform Course — FreeCodeCamp (YouTube)</a>
+                            <a href="https://kodekloud.com/courses/hashicorp-certified-terraform-associate/" target="_blank" rel="noopener" class="resource paid">KodeKloud — Terraform Associate</a>
+                            <a href="https://opentofu.org/docs/" target="_blank" rel="noopener" class="resource free">OpenTofu Documentation</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="terraform" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="ansible">
+                    <div class="card-header">
+                        <div class="card-icon">🅰️</div>
+                        <h3>Ansible & Configuration Management</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Agentless configuration management and application deployment. Define server state with YAML playbooks.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Ansible</span>
+                            <span class="skill-tag">Playbooks</span>
+                            <span class="skill-tag">Roles</span>
+                            <span class="skill-tag">Inventory</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Inventory files: static & dynamic inventory</li>
+                            <li>Playbooks: tasks, handlers, variables, templates (Jinja2)</li>
+                            <li>Roles and Ansible Galaxy</li>
+                            <li>Ansible Vault for secrets encryption</li>
+                            <li>Idempotency and desired state configuration</li>
+                            <li>Ansible vs Puppet vs Chef vs Salt</li>
+                            <li>AWX / Ansible Automation Platform for enterprise</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://docs.ansible.com/ansible/latest/getting_started/" target="_blank" rel="noopener" class="resource free">Ansible Getting Started Guide</a>
+                            <a href="https://www.youtube.com/watch?v=1id6ERvfozo" target="_blank" rel="noopener" class="resource free">Ansible Full Course — TechWorld with Nana</a>
+                            <a href="https://github.com/ansible/ansible-examples" target="_blank" rel="noopener" class="resource free">Ansible Examples (GitHub)</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="ansible" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="pulumi">
+                    <div class="card-header">
+                        <div class="card-icon">🔶</div>
+                        <h3>Pulumi & CDK</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Use real programming languages (Python, TypeScript, Go) to define infrastructure. AWS CDK and Pulumi are the modern alternatives.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Pulumi</span>
+                            <span class="skill-tag">AWS CDK</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Pulumi: stacks, projects, state, providers</li>
+                            <li>AWS CDK: constructs, stacks, apps, L1/L2/L3 constructs</li>
+                            <li>Benefits of general-purpose languages for IaC (loops, conditionals, tests)</li>
+                            <li>CloudFormation (AWS native IaC)</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.pulumi.com/learn/" target="_blank" rel="noopener" class="resource free">Pulumi Learning Pathways</a>
+                            <a href="https://docs.aws.amazon.com/cdk/v2/guide/home.html" target="_blank" rel="noopener" class="resource free">AWS CDK Developer Guide</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="pulumi" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 9 ===== -->
+        <section class="phase" id="phase-9" data-phase="9">
+            <div class="phase-marker"><span>09</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">☁️</div>
+                <div>
+                    <span class="phase-tag intermediate">Intermediate · Month 7–8</span>
+                    <h2 class="phase-title">Cloud Providers</h2>
+                    <p class="phase-desc">Master at least one major cloud platform deeply. AWS is the market leader, but Azure and GCP are equally viable career paths.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="aws">
+                    <div class="card-header">
+                        <div class="card-icon">🟠</div>
+                        <h3>Amazon Web Services (AWS)</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>The largest cloud provider. Focus on core services: EC2, S3, VPC, IAM, RDS, Lambda, ECS/EKS, CloudWatch, Route53.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">EC2</span>
+                            <span class="skill-tag">S3</span>
+                            <span class="skill-tag">VPC</span>
+                            <span class="skill-tag">IAM</span>
+                            <span class="skill-tag">EKS</span>
+                            <span class="skill-tag">Lambda</span>
+                        </div>
+                        <h4>Core Services to Master</h4>
+                        <ul>
+                            <li><strong>Compute:</strong> EC2, Lambda, ECS, EKS, Fargate</li>
+                            <li><strong>Storage:</strong> S3, EBS, EFS, Glacier</li>
+                            <li><strong>Networking:</strong> VPC, Subnets, Security Groups, NACLs, ALB/NLB, Route53, CloudFront</li>
+                            <li><strong>Identity:</strong> IAM (users, roles, policies), STS, SSO/Identity Center</li>
+                            <li><strong>Database:</strong> RDS, DynamoDB, ElastiCache, Aurora</li>
+                            <li><strong>Monitoring:</strong> CloudWatch (metrics, logs, alarms), X-Ray, CloudTrail</li>
+                            <li><strong>CI/CD:</strong> CodePipeline, CodeBuild, CodeDeploy</li>
+                            <li><strong>Messaging:</strong> SQS, SNS, EventBridge</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://aws.amazon.com/free/" target="_blank" rel="noopener" class="resource free">AWS Free Tier — Hands-on practice</a>
+                            <a href="https://explore.skillbuilder.aws/" target="_blank" rel="noopener" class="resource free">AWS Skill Builder — Free courses</a>
+                            <a href="https://www.youtube.com/watch?v=SOTamWNgDKc" target="_blank" rel="noopener" class="resource free">AWS Certified Cloud Practitioner — FreeCodeCamp</a>
+                            <a href="https://learn.cantrill.io/" target="_blank" rel="noopener" class="resource paid">Adrian Cantrill — AWS Courses (excellent)</a>
+                            <a href="https://tutorialsdojo.com/" target="_blank" rel="noopener" class="resource paid">Tutorials Dojo — Practice Exams</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="aws" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="azure-gcp">
+                    <div class="card-header">
+                        <div class="card-icon">🔵</div>
+                        <h3>Azure & Google Cloud Platform</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Learn at least the basics of a second cloud. Azure dominates enterprise; GCP leads in data/ML and has the best Kubernetes (GKE).</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Azure</span>
+                            <span class="skill-tag">GCP</span>
+                            <span class="skill-tag">Multi-Cloud</span>
+                        </div>
+                        <h4>Key Services</h4>
+                        <ul>
+                            <li><strong>Azure:</strong> VMs, App Service, AKS, Azure DevOps, Entra ID, Blob Storage, Azure Functions</li>
+                            <li><strong>GCP:</strong> Compute Engine, GKE, Cloud Run, Cloud Functions, Cloud Storage, BigQuery, Cloud Build</li>
+                            <li>Multi-cloud strategies and when to use them</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://learn.microsoft.com/en-us/training/azure/" target="_blank" rel="noopener" class="resource free">Microsoft Learn — Azure Training</a>
+                            <a href="https://cloud.google.com/training" target="_blank" rel="noopener" class="resource free">Google Cloud Training</a>
+                            <a href="https://www.youtube.com/watch?v=NKEFWlqnUAo" target="_blank" rel="noopener" class="resource free">Azure Full Course — FreeCodeCamp</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="azure-gcp" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 10 ===== -->
+        <section class="phase" id="phase-10" data-phase="10">
+            <div class="phase-marker"><span>10</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">📊</div>
+                <div>
+                    <span class="phase-tag advanced">Advanced · Month 8–9</span>
+                    <h2 class="phase-title">Monitoring, Logging & Observability</h2>
+                    <p class="phase-desc">You can't fix what you can't see. Implement the three pillars of observability: metrics, logs, and traces.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="prometheus-grafana">
+                    <div class="card-header">
+                        <div class="card-icon">📈</div>
+                        <h3>Prometheus & Grafana</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>The gold standard for metrics collection and visualization. Prometheus scrapes metrics; Grafana creates beautiful dashboards.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Prometheus</span>
+                            <span class="skill-tag">Grafana</span>
+                            <span class="skill-tag">PromQL</span>
+                            <span class="skill-tag">Alerting</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Prometheus architecture: server, exporters, pushgateway, alertmanager</li>
+                            <li>Metric types: counter, gauge, histogram, summary</li>
+                            <li>PromQL queries: rate, increase, histogram_quantile, aggregations</li>
+                            <li>Service discovery: Kubernetes, Consul, file-based</li>
+                            <li>Alertmanager: routing, grouping, inhibition, silencing</li>
+                            <li>Grafana: dashboards, panels, variables, annotations, provisioning</li>
+                            <li>Thanos / Mimir for long-term storage and multi-cluster</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://prometheus.io/docs/introduction/overview/" target="_blank" rel="noopener" class="resource free">Prometheus Documentation</a>
+                            <a href="https://grafana.com/tutorials/" target="_blank" rel="noopener" class="resource free">Grafana Tutorials</a>
+                            <a href="https://www.youtube.com/watch?v=h4Sl21AKiDg" target="_blank" rel="noopener" class="resource free">Prometheus & Grafana — TechWorld with Nana</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="prometheus-grafana" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="logging">
+                    <div class="card-header">
+                        <div class="card-icon">📋</div>
+                        <h3>Logging: ELK / Loki / Fluentd</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Centralized logging is critical for debugging distributed systems. Choose between ELK stack, Grafana Loki, or cloud-native solutions.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">ELK</span>
+                            <span class="skill-tag">Loki</span>
+                            <span class="skill-tag">Fluentd</span>
+                            <span class="skill-tag">Structured Logging</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>ELK Stack: Elasticsearch, Logstash, Kibana</li>
+                            <li>EFK Stack: Elasticsearch, Fluentd/Fluent Bit, Kibana</li>
+                            <li>Grafana Loki: log aggregation designed for Kubernetes</li>
+                            <li>Structured vs unstructured logging, JSON logging</li>
+                            <li>Log shipping, parsing, filtering, and enrichment</li>
+                            <li>Log retention policies and cost management</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" target="_blank" rel="noopener" class="resource free">Elasticsearch Reference</a>
+                            <a href="https://grafana.com/docs/loki/latest/" target="_blank" rel="noopener" class="resource free">Grafana Loki Documentation</a>
+                            <a href="https://www.fluentd.org/guides" target="_blank" rel="noopener" class="resource free">Fluentd Guides</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="logging" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="tracing">
+                    <div class="card-header">
+                        <div class="card-icon">🔍</div>
+                        <h3>Distributed Tracing & OpenTelemetry</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>OpenTelemetry (OTel) is the unified standard for traces, metrics, and logs. Understand how to trace requests across microservices.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">OpenTelemetry</span>
+                            <span class="skill-tag">Jaeger</span>
+                            <span class="skill-tag">Tempo</span>
+                            <span class="skill-tag">Traces</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>OpenTelemetry: SDKs, collectors, exporters, auto-instrumentation</li>
+                            <li>Spans, traces, context propagation (W3C Trace Context)</li>
+                            <li>Jaeger for trace visualization and analysis</li>
+                            <li>Grafana Tempo for trace storage</li>
+                            <li>Correlating traces with logs and metrics</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://opentelemetry.io/docs/" target="_blank" rel="noopener" class="resource free">OpenTelemetry Documentation</a>
+                            <a href="https://www.jaegertracing.io/docs/" target="_blank" rel="noopener" class="resource free">Jaeger Documentation</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="tracing" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 11 ===== -->
+        <section class="phase" id="phase-11" data-phase="11">
+            <div class="phase-marker"><span>11</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🚀</div>
+                <div>
+                    <span class="phase-tag advanced">Advanced · Month 9–10</span>
+                    <h2 class="phase-title">GitOps & Progressive Delivery</h2>
+                    <p class="phase-desc">GitOps uses Git as the single source of truth for declarative infrastructure and applications. Progressive delivery minimizes deployment risk.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="argocd">
+                    <div class="card-header">
+                        <div class="card-icon">🐙</div>
+                        <h3>ArgoCD & FluxCD</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>ArgoCD and FluxCD are the leading GitOps operators for Kubernetes. Automatically sync your cluster state with Git repositories.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">ArgoCD</span>
+                            <span class="skill-tag">FluxCD</span>
+                            <span class="skill-tag">GitOps</span>
+                            <span class="skill-tag">Sync</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>GitOps principles: declarative, versioned, automated, reconciled</li>
+                            <li>ArgoCD: Applications, Projects, Sync Policies, Rollbacks</li>
+                            <li>FluxCD: Kustomization, HelmRelease, GitRepository, ImagePolicy</li>
+                            <li>App-of-Apps pattern for multi-app management</li>
+                            <li>Image automation and tag-based deployments</li>
+                            <li>Multi-cluster GitOps management</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://argo-cd.readthedocs.io/" target="_blank" rel="noopener" class="resource free">ArgoCD Documentation</a>
+                            <a href="https://fluxcd.io/docs/" target="_blank" rel="noopener" class="resource free">FluxCD Documentation</a>
+                            <a href="https://www.youtube.com/watch?v=MeU5_k9ssrs" target="_blank" rel="noopener" class="resource free">ArgoCD Tutorial — TechWorld with Nana</a>
+                            <a href="https://opengitops.dev/" target="_blank" rel="noopener" class="resource free">OpenGitOps — Principles & Standards</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="argocd" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="progressive-delivery">
+                    <div class="card-header">
+                        <div class="card-icon">🎯</div>
+                        <h3>Progressive Delivery Strategies</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Deploy with confidence using canary releases, blue-green deployments, feature flags, and automated rollbacks.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Canary</span>
+                            <span class="skill-tag">Blue-Green</span>
+                            <span class="skill-tag">Feature Flags</span>
+                            <span class="skill-tag">Argo Rollouts</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>Blue-Green deployments: zero-downtime switching</li>
+                            <li>Canary releases: gradual traffic shifting with metrics analysis</li>
+                            <li>Argo Rollouts for automated canary & blue-green on K8s</li>
+                            <li>Feature flags: LaunchDarkly, Unleash, Flagsmith</li>
+                            <li>A/B testing in production</li>
+                            <li>Automated rollback based on error rates / latency</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://argoproj.github.io/argo-rollouts/" target="_blank" rel="noopener" class="resource free">Argo Rollouts Documentation</a>
+                            <a href="https://martinfowler.com/bliki/CanaryRelease.html" target="_blank" rel="noopener" class="resource free">Martin Fowler — Canary Release</a>
+                            <a href="https://launchdarkly.com/blog/what-are-feature-flags/" target="_blank" rel="noopener" class="resource free">LaunchDarkly — Feature Flags Guide</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="progressive-delivery" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 12 ===== -->
+        <section class="phase" id="phase-12" data-phase="12">
+            <div class="phase-marker"><span>12</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🛡️</div>
+                <div>
+                    <span class="phase-tag advanced">Advanced · Month 10</span>
+                    <h2 class="phase-title">DevSecOps & Supply Chain Security</h2>
+                    <p class="phase-desc">Shift security left. Integrate security scanning, secrets management, and compliance into every stage of the pipeline.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="devsecops">
+                    <div class="card-header">
+                        <div class="card-icon">🛡️</div>
+                        <h3>Security in the Pipeline</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Automate security at every stage: SAST, DAST, SCA, container scanning, secrets detection, and policy-as-code.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SAST</span>
+                            <span class="skill-tag">DAST</span>
+                            <span class="skill-tag">SCA</span>
+                            <span class="skill-tag">Trivy</span>
+                            <span class="skill-tag">Vault</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>SAST (Static Application Security Testing): SonarQube, Semgrep, CodeQL</li>
+                            <li>DAST (Dynamic Application Security Testing): OWASP ZAP, Burp Suite</li>
+                            <li>SCA (Software Composition Analysis): Dependabot, Snyk, Renovate</li>
+                            <li>Container image scanning: Trivy, Grype, Docker Scout</li>
+                            <li>Secrets management: HashiCorp Vault, AWS Secrets Manager, External Secrets Operator</li>
+                            <li>Secrets detection: GitLeaks, TruffleHog</li>
+                            <li>Policy-as-Code: OPA/Gatekeeper, Kyverno, Checkov</li>
+                            <li>SBOM (Software Bill of Materials): Syft, Cosign, SLSA</li>
+                            <li>Supply chain security: Sigstore, in-toto, SLSA framework</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://developer.hashicorp.com/vault/tutorials" target="_blank" rel="noopener" class="resource free">HashiCorp Vault Tutorials</a>
+                            <a href="https://trivy.dev/" target="_blank" rel="noopener" class="resource free">Trivy — Container Security Scanner</a>
+                            <a href="https://owasp.org/www-project-devsecops-guideline/" target="_blank" rel="noopener" class="resource free">OWASP DevSecOps Guideline</a>
+                            <a href="https://slsa.dev/" target="_blank" rel="noopener" class="resource free">SLSA — Supply Chain Security Framework</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="devsecops" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 13 ===== -->
+        <section class="phase" id="phase-13" data-phase="13">
+            <div class="phase-marker"><span>13</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🏭</div>
+                <div>
+                    <span class="phase-tag expert">Expert · Month 11</span>
+                    <h2 class="phase-title">Platform Engineering & SRE</h2>
+                    <p class="phase-desc">The future of DevOps is Platform Engineering. Build Internal Developer Platforms (IDPs) and apply SRE principles at scale.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="platform-engineering">
+                    <div class="card-header">
+                        <div class="card-icon">🏭</div>
+                        <h3>Internal Developer Platforms</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Build golden paths and self-service platforms so developers can deploy independently. Backstage, Port, and Kratix are key tools.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Backstage</span>
+                            <span class="skill-tag">Port</span>
+                            <span class="skill-tag">IDP</span>
+                            <span class="skill-tag">Golden Paths</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>What is Platform Engineering and why it matters</li>
+                            <li>Internal Developer Platforms (IDPs): self-service infrastructure</li>
+                            <li>Backstage by Spotify: service catalog, templates, plugins</li>
+                            <li>Port: developer portal for visibility and self-service</li>
+                            <li>Crossplane for infrastructure abstraction on Kubernetes</li>
+                            <li>Golden paths: paved roads for common workflows</li>
+                            <li>Team Topologies: platform, stream-aligned, enabling, complicated-subsystem</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://backstage.io/docs/overview/what-is-backstage" target="_blank" rel="noopener" class="resource free">Backstage Documentation</a>
+                            <a href="https://platformengineering.org/" target="_blank" rel="noopener" class="resource free">Platform Engineering Community</a>
+                            <a href="https://www.crossplane.io/docs" target="_blank" rel="noopener" class="resource free">Crossplane Documentation</a>
+                            <a href="https://teamtopologies.com/" target="_blank" rel="noopener" class="resource paid">Team Topologies Book</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="platform-engineering" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="sre">
+                    <div class="card-header">
+                        <div class="card-icon">📟</div>
+                        <h3>Site Reliability Engineering (SRE)</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Apply SRE principles: SLIs, SLOs, error budgets, toil reduction, incident management, and chaos engineering.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SLI/SLO</span>
+                            <span class="skill-tag">Error Budgets</span>
+                            <span class="skill-tag">Chaos Engineering</span>
+                            <span class="skill-tag">Incident Mgmt</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>SLIs (Service Level Indicators), SLOs (Service Level Objectives), SLAs</li>
+                            <li>Error budgets and budget-based release decisions</li>
+                            <li>Toil identification and reduction</li>
+                            <li>Incident management: on-call, postmortems, blameless culture</li>
+                            <li>Chaos Engineering: Chaos Monkey, Litmus, Gremlin</li>
+                            <li>Capacity planning and load testing (k6, Locust)</li>
+                            <li>Runbooks and automation of operational tasks</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://sre.google/books/" target="_blank" rel="noopener" class="resource free">Google SRE Books (free online)</a>
+                            <a href="https://www.coursera.org/learn/site-reliability-engineering-slos" target="_blank" rel="noopener" class="resource free">Google — Developing SLOs (Coursera)</a>
+                            <a href="https://litmuschaos.io/" target="_blank" rel="noopener" class="resource free">LitmusChaos — Chaos Engineering for K8s</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="sre" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PHASE 14 ===== -->
+        <section class="phase" id="phase-14" data-phase="14">
+            <div class="phase-marker"><span>14</span></div>
+            <div class="phase-header">
+                <div class="phase-icon">🤖</div>
+                <div>
+                    <span class="phase-tag expert">Expert · Month 12</span>
+                    <h2 class="phase-title">AI-Powered DevOps & Emerging Trends</h2>
+                    <p class="phase-desc">The cutting edge of DevOps in 2026. AI copilots, AIOps, MLOps, FinOps, and the future of infrastructure.</p>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <article class="card" data-topic="aiops">
+                    <div class="card-header">
+                        <div class="card-icon">🤖</div>
+                        <h3>AIOps & AI-Assisted DevOps</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Leverage AI for anomaly detection, root cause analysis, predictive scaling, and intelligent alerting. Use AI copilots for IaC and pipeline generation.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">AIOps</span>
+                            <span class="skill-tag">LLMs</span>
+                            <span class="skill-tag">Copilot</span>
+                            <span class="skill-tag">MLOps</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>AIOps: AI for IT Operations — anomaly detection, noise reduction, RCA</li>
+                            <li>AI coding assistants: GitHub Copilot, Amazon Q Developer, Gemini Code Assist</li>
+                            <li>LLM-powered IaC generation and review</li>
+                            <li>Intelligent alerting and alert correlation</li>
+                            <li>Predictive auto-scaling based on ML models</li>
+                            <li>MLOps: deploying and managing ML models (MLflow, Kubeflow, Seldon)</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.coursera.org/learn/mlops-fundamentals" target="_blank" rel="noopener" class="resource free">Google — MLOps Fundamentals (Coursera)</a>
+                            <a href="https://mlflow.org/docs/latest/" target="_blank" rel="noopener" class="resource free">MLflow Documentation</a>
+                            <a href="https://www.kubeflow.org/docs/" target="_blank" rel="noopener" class="resource free">Kubeflow Documentation</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="aiops" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="finops">
+                    <div class="card-header">
+                        <div class="card-icon">💰</div>
+                        <h3>FinOps & Cloud Cost Optimization</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Cloud costs can spiral out of control. FinOps practices help teams optimize spending while maintaining performance.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">FinOps</span>
+                            <span class="skill-tag">Cost Optimization</span>
+                            <span class="skill-tag">Right-sizing</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>FinOps framework: inform, optimize, operate</li>
+                            <li>Cost visibility: tagging strategies, cost allocation, showback/chargeback</li>
+                            <li>Right-sizing instances and resources</li>
+                            <li>Reserved instances, savings plans, spot instances</li>
+                            <li>Tools: Kubecost, Infracost, AWS Cost Explorer, CloudHealth</li>
+                            <li>GreenOps: sustainable cloud computing</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://www.finops.org/" target="_blank" rel="noopener" class="resource free">FinOps Foundation</a>
+                            <a href="https://www.infracost.io/" target="_blank" rel="noopener" class="resource free">Infracost — Cloud cost estimates for Terraform</a>
+                            <a href="https://www.kubecost.com/" target="_blank" rel="noopener" class="resource free">Kubecost — Kubernetes cost monitoring</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="finops" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+
+                <article class="card" data-topic="wasm-edge">
+                    <div class="card-header">
+                        <div class="card-icon">⚡</div>
+                        <h3>WebAssembly, Edge & Serverless</h3>
+                        <button class="card-toggle" aria-label="Expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+                    </div>
+                    <div class="card-body">
+                        <p>Emerging compute paradigms. WebAssembly on the server side, edge computing, and serverless architectures are shaping the future.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">WASM</span>
+                            <span class="skill-tag">Edge</span>
+                            <span class="skill-tag">Serverless</span>
+                            <span class="skill-tag">Deno Deploy</span>
+                        </div>
+                        <h4>Key Concepts</h4>
+                        <ul>
+                            <li>WebAssembly (WASM): WasmEdge, Spin, wasmCloud for server-side</li>
+                            <li>WASI (WebAssembly System Interface)</li>
+                            <li>Edge computing: Cloudflare Workers, Deno Deploy, Vercel Edge</li>
+                            <li>Serverless: AWS Lambda, Cloud Functions, Azure Functions at scale</li>
+                            <li>Serverless containers: AWS Fargate, Cloud Run, Azure Container Apps</li>
+                            <li>Event-driven architectures: EventBridge, Knative</li>
+                        </ul>
+                        <h4>🔗 Learning Resources</h4>
+                        <div class="resources">
+                            <a href="https://developer.fermyon.com/spin/" target="_blank" rel="noopener" class="resource free">Fermyon Spin — WASM Microservices</a>
+                            <a href="https://workers.cloudflare.com/" target="_blank" rel="noopener" class="resource free">Cloudflare Workers</a>
+                            <a href="https://www.serverless.com/learn/" target="_blank" rel="noopener" class="resource free">Serverless Framework — Learn</a>
+                        </div>
+                        <label class="card-check"><input type="checkbox" data-id="wasm-edge" /><span>Mark as completed</span></label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======== Certifications Section ======== -->
+    <section class="certifications" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Certifications</span>
+                <h2 class="section-title">Recommended Certifications</h2>
+                <p class="section-desc">Industry-recognized certifications to validate your skills and boost your career.</p>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">☸️</div>
+                    <h3>CKA</h3>
+                    <p>Certified Kubernetes Administrator</p>
+                    <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">☸️</div>
+                    <h3>CKAD</h3>
+                    <p>Certified Kubernetes Application Developer</p>
+                    <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🟠</div>
+                    <h3>AWS SAA</h3>
+                    <p>AWS Solutions Architect Associate</p>
+                    <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🟣</div>
+                    <h3>Terraform Assoc.</h3>
+                    <p>HashiCorp Terraform Associate</p>
+                    <a href="https://developer.hashicorp.com/terraform/tutorials/certification" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🐧</div>
+                    <h3>LFCS</h3>
+                    <p>Linux Foundation Certified Sysadmin</p>
+                    <a href="https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🔵</div>
+                    <h3>AZ-400</h3>
+                    <p>Azure DevOps Engineer Expert</p>
+                    <a href="https://learn.microsoft.com/en-us/certifications/devops-engineer/" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🔒</div>
+                    <h3>CKS</h3>
+                    <p>Certified Kubernetes Security Specialist</p>
+                    <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">🟡</div>
+                    <h3>GCP PDE</h3>
+                    <p>Google Professional DevOps Engineer</p>
+                    <a href="https://cloud.google.com/learn/certification/cloud-devops-engineer" target="_blank" rel="noopener">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== Footer ======== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="nav-icon">⚙️</span>
+                    <span>DevOps Roadmap <span class="accent">2026</span></span>
+                </div>
+                <p class="footer-note">Built with ❤️ for the DevOps community. Resources are curated for quality. Keep learning, keep building.</p>
+                <div class="footer-links">
+                    <a href="https://roadmap.sh/devops" target="_blank" rel="noopener">roadmap.sh</a>
+                    <a href="https://github.com/bregman-arie/devops-exercises" target="_blank" rel="noopener">DevOps Exercises</a>
+                    <a href="https://github.com/MichaelCade/90DaysOfDevOps" target="_blank" rel="noopener">90 Days of DevOps</a>
+                    <a href="https://devopsroadmap.io" target="_blank" rel="noopener">DevOps Roadmap.io</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 DevOps Roadmap. Open-source and free to use.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======== Sidebar Navigation ======== -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-title">Phases</div>
+        <ul class="sidebar-list" id="sidebarList">
+            <!-- Filled by JS -->
+        </ul>
+    </aside>
+
+    <!-- ======== Back to Top ======== -->
+    <button class="back-to-top" id="backToTop" title="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
